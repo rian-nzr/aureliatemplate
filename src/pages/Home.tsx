@@ -62,7 +62,7 @@ export const Home: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-4xl sm:text-5xl md:text-7xl font-serif font-light tracking-wide leading-tight mb-6 max-w-4xl"
           >
-            The Pinnacle of <span className="font-normal italic text-amber-100">Extraordinary</span> Living
+            The Pinnacle of <span className="font-normal italic text-amber-100">Luar Biasa</span> Living
           </motion.h1>
 
           <motion.p
@@ -71,7 +71,7 @@ export const Home: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-sm md:text-lg text-slate-300 font-light tracking-wide max-w-2xl mb-12 leading-relaxed"
           >
-            Curating the world's most architectural masterpieces, private islands, and penthouse estates with absolute discretion.
+            Mengkurasi mahakarya arsitektur, pulau pribadi, dan perkebunan penthouse paling mewah di dunia dengan kebijaksanaan mutlak.
           </motion.p>
 
           {/* SEARCH BAR */}
@@ -87,7 +87,7 @@ export const Home: React.FC = () => {
               <div className="flex flex-col text-left border-b md:border-b-0 md:border-r border-slate-800 pb-3 md:pb-0 md:pr-4">
                 <label className="text-[10px] uppercase tracking-widest text-amber-500 font-bold mb-1.5 flex items-center gap-1.5">
                   <MapPin className="w-3 h-3" />
-                  Location
+Lokasi
                 </label>
                 <select
                   value={searchFilters.location}
@@ -106,15 +106,15 @@ export const Home: React.FC = () => {
               <div className="flex flex-col text-left border-b md:border-b-0 md:border-r border-slate-800 pb-3 md:pb-0 md:pr-4 md:pl-2">
                 <label className="text-[10px] uppercase tracking-widest text-amber-500 font-bold mb-1.5 flex items-center gap-1.5">
                   <DollarSign className="w-3 h-3" />
-                  Price Range
+Rentang Harga
                 </label>
                 <select
                   value={searchFilters.priceRange}
                   onChange={(e) => handleFilterChange('priceRange', e.target.value)}
                   className="bg-transparent text-white text-sm font-light focus:outline-none cursor-pointer w-full"
                 >
-                  <option value="Any" className="bg-slate-950 text-white">Any Price</option>
-                  <option value="under-5m" className="bg-slate-950 text-white">Under $5,000,000</option>
+                  <option value="Any" className="bg-slate-950 text-white">Semua Harga</option>
+                  <option value="under-5m" className="bg-slate-950 text-white">Di bawah $5.000.000</option>
                   <option value="5m-10m" className="bg-slate-950 text-white">$5,000,000 - $10,000,000</option>
                   <option value="10m-plus" className="bg-slate-950 text-white">$10,000,000+</option>
                 </select>
@@ -124,14 +124,14 @@ export const Home: React.FC = () => {
               <div className="flex flex-col text-left border-b md:border-b-0 pb-3 md:pb-0 md:pr-4 md:pl-2">
                 <label className="text-[10px] uppercase tracking-widest text-amber-500 font-bold mb-1.5 flex items-center gap-1.5">
                   <HomeIcon className="w-3 h-3" />
-                  Property Type
+Jenis Properti
                 </label>
                 <select
                   value={searchFilters.type}
                   onChange={(e) => handleFilterChange('type', e.target.value)}
                   className="bg-transparent text-white text-sm font-light focus:outline-none cursor-pointer w-full"
                 >
-                  <option value="Any" className="bg-slate-950 text-white">Any Type</option>
+                  <option value="Any" className="bg-slate-950 text-white">Semua Jenis</option>
                   <option value="Villa" className="bg-slate-950 text-white">Villa</option>
                   <option value="Penthouse" className="bg-slate-950 text-white">Penthouse</option>
                   <option value="Mansion" className="bg-slate-950 text-white">Mansion</option>
@@ -146,7 +146,7 @@ export const Home: React.FC = () => {
                 className="w-full h-12 md:h-14 bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs uppercase tracking-[0.2em] font-bold transition-all duration-300 rounded-sm flex items-center justify-center gap-2 shadow-lg cursor-pointer mt-2 md:mt-0"
               >
                 <Search className="w-4 h-4" />
-                Find Estate
+                Temukan Properti
               </button>
 
             </form>
@@ -155,7 +155,7 @@ export const Home: React.FC = () => {
 
         {/* Scroll Indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2">
-          <span className="text-[9px] uppercase tracking-[0.3em] text-slate-400 font-light">Scroll Explore</span>
+          <span className="text-[9px] uppercase tracking-[0.3em] text-slate-400 font-light">Gulir & Jelajahi</span>
           <div className="w-[1px] h-10 bg-slate-800 relative overflow-hidden">
             <div className="absolute top-0 left-0 right-0 h-1/2 bg-amber-500 animate-scroll-line" />
           </div>
